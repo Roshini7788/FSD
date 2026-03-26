@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+  background: #fff5f7;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: pink;
+}
+
+.hidden {
+  display: none;
+}
+
+img {
+  width: 250px;
+  margin: 20px;
+  border-radius: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  background: hotpink;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#colors {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.color-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+}
+/* Only fixes — no UI changes */
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
